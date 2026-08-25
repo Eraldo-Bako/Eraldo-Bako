@@ -2,9 +2,9 @@
 Hi there, I am a Computer Engineering student who specializes in breaking computers and writing garbage-like and questionable code. Below you will find entirely useless stuff about me. Have fun reading, yay.
 ## Programming Languages I kind of know
 ### Intermediate
-- C, C++, Python
+- C, C++, Python, Bash, CMake
 ### Beginner
-- JavaScript, Bash
+- JavaScript, Rust
 ### Learning
 - C#, Java
 ## Projects
