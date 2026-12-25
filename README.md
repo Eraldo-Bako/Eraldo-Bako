@@ -1,4 +1,4 @@
-# Eraldo Bako <a href="https://hosted.weblate.org/engage/blackbox/"><img src="https://hosted.weblate.org/widget/blackbox/-/sq/svg-badge.svg" alt="Translation status"></a>
+# [Eraldo Bako](https://github.com/Eraldo-Bako.gpg) <a href="https://hosted.weblate.org/engage/blackbox/"><img src="https://hosted.weblate.org/widget/blackbox/-/sq/svg-badge.svg" alt="Translation status"></a>
 Hi there, I am a Computer Engineering student who specializes in breaking computers and writing garbage-like and questionable code. Below you will find entirely useless stuff about me. Have fun reading, yay.
 ## Programming Languages I kind of know
 ### Intermediate
